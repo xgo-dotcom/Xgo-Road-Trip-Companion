@@ -209,3 +209,11 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - Checked for outside requests: no `http://`, `https://`, `<link>`, `<img src>`, `fetch`, or `XMLHttpRequest` in the file — passed.
 - Checked the visible screen text contains no "demo" wording — passed.
 - Config checked: valid JSON, version 1.3.0, no real keys (all API tokens empty); API base URLs match API.md.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Phone-first responsive, dark terminal professional, left-hand scrolling icon rail, every button works.
+- Honest demo/starter limits stated in-app; local/offline-first and privacy where relevant.
+- How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
