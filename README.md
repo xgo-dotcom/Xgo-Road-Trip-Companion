@@ -1,7 +1,7 @@
 # Xgo Road Trip Companion
 
 **By Joel Garland — Xgo AI**
-**Price: US$49 one-off. Demo / educational only.**
+**Price: US$49 subscription. Demo / educational only.**
 
 ## What it is
 
@@ -99,7 +99,7 @@ Tap the bar at the bottom to move between pages. Only one page shows at a time, 
 ## Why this app is better (honestly)
 
 - **Works offline** — no internet needed, nothing is sent anywhere.
-- **One-off price (US$49)** — no subscription, no account, no login.
+- **One-off price (US$49)** — subscription only, no account, no login.
 - **Simple** — big buttons, clear labels, plain words.
 - **Instant** — no waiting, no delays, every button answers straight away.
 - **Made to help people** — built for people who need a hand, not for ads or tracking.
@@ -176,7 +176,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 **What this product does with it:** Optional upgrade: ask Gemini to draft a trip summary or a packing checklist from the demo route before you leave. Gemini does not provide live routes, traffic, or road conditions — the companion is still a demo, and you must check real road conditions before you go.
 
-**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a one-off price, no subscription, no account needed, and a starter made to help people.
+**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a subscription price, subscription only, no account needed, and a starter made to help people.
 
 ## Future-proofing (v1.3.0 — Dec 2026)
 
@@ -217,3 +217,12 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
